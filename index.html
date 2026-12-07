@@ -199,6 +199,8 @@ section{
 .project-card:hover{
     transform:scale(1.05);
 }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+    .tag { border: 1px solid var(--line); color: #c8d5e7; background: rgba(255,255,255,.025); padding: 5px 10px; border-radius: 999px; font-size: .78rem; }
 
 /* Contact */
 
@@ -1013,6 +1015,20 @@ nav ul.active{
     <h2 class="title">Projects</h2>
 
     <div class="projects">
+        <div class="project-card">
+            <h3>Policy Assistant – RAG-Based AI Application</h3>
+            <p>
+                Developing a policy-question-answering proof of concept using retrieval-augmented
+              generation. The backend includes document metadata and retrieval foundations,
+              user-context-based access filtering, JWT-based development authentication,
+              and PostgreSQL with vector search.
+            </p>
+             <div class="project-links">
+       
+        <a href="https://github.com/Neha229" target="_blank">GitHub</a>
+    </div>
+        </div>
+
 
         <div class="project-card">
             <h3>Brain Tumor Detection using NSEDAN</h3>
@@ -1020,6 +1036,7 @@ nav ul.active{
                 Developed an intelligent MRI-based brain tumor detection
                 system using Neuro-Inspired Self-Evolving Dual-Attention Network.
             </p>
+            <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Flyway</span><span class="tag">JWT</span><span class="tag">Ollama</span></div>
              <div class="project-links">
        
         <a href="https://github.com/Neha229" target="_blank">GitHub</a>
@@ -1032,23 +1049,13 @@ nav ul.active{
                 AI-powered disease classification system for detecting
                 Brown Spot, Leaf Smut and Bacterial Leaf Blight.
             </p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Image Classification</span></div>
              <div class="project-links">
        
         <a href="https://github.com/Neha229" target="_blank">GitHub</a>
     </div>
         </div>
 
-        <div class="project-card">
-            <h3>Full Stack Web Applications</h3>
-            <p>
-                Built responsive web applications during internship using
-                HTML, CSS, JavaScript, Python and Django.
-            </p>
-             <div class="project-links">
-       
-        <a href="https://github.com/Neha229" target="_blank">GitHub</a>
-    </div>
-        </div>
          <div class="project-card">
     <h3>Hepatitis Disease Prediction System</h3>
     <p>
@@ -1057,6 +1064,7 @@ nav ul.active{
         improving model reliability by 20%, and built a web-based
         diagnostic interface for end-to-end disease prediction.
     </p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Preprocessing</span></div>
      <div class="project-links">
        
         <a href="https://github.com/Neha229" target="_blank">GitHub</a>
@@ -1071,6 +1079,7 @@ nav ul.active{
         by 35% and automated donor-recipient matching, reducing manual
         processing effort by 40%.
     </p>
+    <div class="tags"><span class="tag">SQL</span><span class="tag">Database Design</span><span class="tag">Web Development</span></div>
      <div class="project-links">
        
         <a href="https://github.com/Neha229" target="_blank">GitHub</a>
@@ -1085,6 +1094,7 @@ nav ul.active{
         streamlined information retrieval for staff, and enhanced the
         overall user experience through efficient service management.
     </p>
+    <div class="tags"><span class="tag">Web Development</span><span class="tag">UI/UX</span><span class="tag">Application Design</span></div>
      <div class="project-links">
        
         <a href="https://github.com/Neha229" target="_blank">GitHub</a>
@@ -1158,7 +1168,7 @@ nav ul.active{
         <p>💼 LinkedIn: https://www.linkedin.com/in/neha-n-b5505b233</p>
         <p>💻 GitHub: https://github.com/Neha229</p>
 
-        <a href="NehaN_resume.pdf" class="btn">Download Resume</a>
+        <a href="NehaN.pdf" class="btn">Download Resume</a>
     </div>
 </section>
 
